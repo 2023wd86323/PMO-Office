@@ -1,0 +1,27 @@
+PMO OFFICE - PROJECT PLAN
+
+Project Name: PMO Project Tracking
+Department: Project Management Office
+
+1. Project Objective
+Maintain a centralized repository for project inventory,
+planning documents and resource tracking.
+
+2. Project Activities
+- Maintain project inventory.
+- Track project status and ownership.
+- Update project planning documents.
+- Synchronize changes with the GitHub repository.
+
+3. Responsibilities
+- PMO Team: Project coordination and tracking.
+- Development Team: Technical project support.
+- Project Manager: Monitor progress and milestones.
+
+4. Deliverables
+- Project Inventory
+- Project Plan
+- Updated GitHub Repository
+
+5. Version Control
+All project updates will be maintained using Git.
